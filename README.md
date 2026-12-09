@@ -10,7 +10,7 @@ Data analysis project exploring customer purchasing behavior and order patterns 
 This dataset contains customer purchasing behavior and order information.
 - It has a total of 2,019,501 rows and 12 columns.
 - The dataset includes information about customers, orders, products, departments, purchase days, purchase times, and reorder behavior.
-## Anaiysis
+## Analysis
 - Top 10 Most Ordered Products
 - Number of Purchases by Day of the Week
 - Purchase Time Periods
